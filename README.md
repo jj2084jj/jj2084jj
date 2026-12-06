@@ -1,7 +1,7 @@
 <div align="center">
 https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:115e59,100:3ecf8e&height=260&section=header&text=Joeun%20Kim&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=6yr%20Frontend%20Architect%20%C2%B7%20AI%20Workflow%20Engineer%20%C2%B7%20Ex-Broadcast%20%26%20Film%20Editor&descSize=15&descAlignY=60&animation=fadeIn
 
-[[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=3ECF8E&center=true&vCenter=true&width=760&lines=Solving+Real+Workflow+Problems+with+Frontend+%26+AI+Systems;1%2F10+Dev+Time+via+Agent+Orchestration+%26+Hybrid+RAG;From+Documentary+%26+Broadcast+Editing+to+100%25+Rust+AI+Studio]](https://github.com/jj2084jj)
+[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=3ECF8E&center=true&vCenter=true&width=760&lines=Solving+Real+Workflow+Problems+with+Frontend+%26+AI+Systems;1%2F10+Dev+Time+via+Agent+Orchestration+%26+Hybrid+RAG;From+Documentary+%26+Broadcast+Editing+to+100%25+Rust+AI+Studio](https://github.com/jj2084jj)
 
 <p align="center">
   <a href="mailto:whdms3368@gmail.com">
