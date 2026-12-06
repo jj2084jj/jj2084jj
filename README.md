@@ -105,8 +105,6 @@ Rust &amp; Local-First Systems       [██████████████
 
 <div align="center">
 
-[https://github-readme-stats.vercel.app/api?username=jj2084jj&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3ECF8E&icon_color=3ECF8E]
-[https://github-readme-stats.vercel.app/api/top-langs/?username=jj2084jj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3ECF8E]
 
 </div>
 
