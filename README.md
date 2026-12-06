@@ -110,6 +110,5 @@ Rust &amp; Local-First Systems       [██████████████
 
 <div align="center">
 
-[https://capsule-render.vercel.app/api?type=waving&color=0:3ecf8e,50:115e59,100:0f172a&height=110&section=footer]
 
 </div>
