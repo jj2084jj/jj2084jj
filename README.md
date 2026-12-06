@@ -23,7 +23,7 @@
 
 - **Frontend Architect (6 Years)**: Built high-reliability systems across real-time crypto exchanges (WebSocket orderbook · TradingView Datafeed), global commerce admin platforms (Next.js App Router · FSD · Lexical), and spatial data visualization (Vue.js · Kakao Maps).  
   <sub>실시간 금융 거래소, 글로벌 커머스 기획전 어드민, 부동산·기상 공간 시각화 등 복잡한 도메인의 프론트엔드 아키텍처를 설계·구축했습니다.</sub>
-- **Production AI Workflow Engineer**: Treats AI as an end-to-end engineering pipeline rather than a simple code generator — designing **Hybrid RAG** and **Multi-Agent Orchestration · Skill** workflows validated in real production teams.  
+- **Production AI Workflow Engineer**: Treats AI as an end-to-end engineering pipeline rather than a simple code generator - designing **Hybrid RAG** and **Multi-Agent Orchestration · Skill** workflows validated in real production teams.  
   <sub>Confluence 기반 Hybrid RAG와 Agent Orchestration · Skill 워크플로를 실무에 도입해 개발·분석 생산성을 크게 높였습니다.</sub>
 - **Ex-Broadcast & Film Editor (2–3 Years)**: Prior to software engineering, worked in documentary film, TV variety, and commercial video editing & on-set production. Deep domain fluency in media workflows now powers my UX sense and **AI-native video tools (`Clipflow` · `CueFinder`)**.  
   <sub>다큐영화·예능·광고영상 편집 및 현장 경험을 바탕으로, 사용자 중심 UX와 AI 영상 자동화 도구를 직접 설계합니다.</sub>
@@ -48,9 +48,9 @@ Rust &amp; Local-First Systems       [██████████████
 </pre>
 
 ### Strengths & How I Balance Them
-- **Strength — Fast, Boundary-Free Execution**: Understands the goal first, then ships and validates end-to-end — spanning frontend architecture, Hybrid RAG, Local LLM PoCs, Rust servers, self-hosted Mac mini ops, and e-commerce automation tools.  
+- **Strength - Fast, Boundary-Free Execution**: Understands the goal first, then ships and validates end-to-end - spanning frontend architecture, Hybrid RAG, Local LLM PoCs, Rust servers, self-hosted Mac mini ops, and e-commerce automation tools.  
   <sub>낯선 기술도 목적을 먼저 이해하고 직접 구현·검증해 실제 업무 개선으로 연결합니다.</sub>
-- **Balance — Turning Speed into Systemized Quality**: Fast iteration can risk drift or missed edge cases, so I lock quality into automated guardrails — **FSD layer boundaries, Zod schemas, Vitest/E2E tests, code-review Skills, and Spec Lock (`orch-kit`)**.  
+- **Balance - Turning Speed into Systemized Quality**: Fast iteration can risk drift or missed edge cases, so I lock quality into automated guardrails - **FSD layer boundaries, Zod schemas, Vitest/E2E tests, code-review Skills, and Spec Lock (`orch-kit`)**.  
   <sub>빠른 실행력이 품질 저하로 이어지지 않도록 자동 검증 게이트와 구조적 규칙으로 보완합니다.</sub>
 
 ## Featured AI & Product Projects
